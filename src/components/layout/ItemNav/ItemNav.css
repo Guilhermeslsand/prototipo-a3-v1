@@ -1,0 +1,26 @@
+.item-navegacao {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  min-height: 44px;
+  border-radius: 8px;
+  color: var(--cor-texto-secundario);
+  font-size: 0.875rem;
+}
+.item-navegacao:hover {
+  background: var(--cor-superficie-secundaria);
+}
+.item-navegacao--ativo {
+  background: var(--cor-primaria-clara);
+  color: var(--cor-primaria-escura);
+  font-weight: 600;
+}
+.item-navegacao--recolhido {
+  justify-content: center;
+}
+.item-navegacao__icone {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}

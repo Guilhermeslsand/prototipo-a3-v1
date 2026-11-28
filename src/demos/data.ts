@@ -1,0 +1,8 @@
+import { Home, MapPin, UserRound } from 'lucide-react';
+import type { GrupoMenu } from '../types/navegacao.types';
+import type { Destination } from '../types/travel';
+export const portrait = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="#ccfbf1"/><circle cx="40" cy="28" r="15" fill="#0f766e"/><path d="M10 80a30 30 0 0 1 60 0" fill="#0f766e"/></svg>')}`;
+export const logoImage = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40"><rect width="40" height="40" rx="8" fill="#0f766e"/><path d="M8 19l24-10-9 22-5-9z" fill="white"/><text x="48" y="28" font-family="sans-serif" font-weight="bold" font-size="25" fill="#0f766e">Roamly</text></svg>')}`;
+export const landscape = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 220"><rect width="500" height="220" fill="#b9e4ee"/><circle cx="398" cy="56" r="30" fill="#ffe0a0"/><path d="M0 178L130 55 240 175 340 90 500 190V220H0Z" fill="#49867e"/><path d="M0 190Q140 145 260 190T500 175V220H0Z" fill="#0f766e"/></svg>')}`;
+export const destination: Destination = { city:'Gramado', country:'Brasil', description:'Natureza, gastronomia e arquitetura na Serra Gaúcha.', image:landscape, price:1890, match:94 };
+export const groups: GrupoMenu[] = [{id:'plan',titulo:'Planejamento',itens:[{id:'home',rotulo:'Início',caminho:'/trip',icone:Home,caminhosRelacionados:['/trip/details']},{id:'dest',rotulo:'Destinos',caminho:'/destinations',icone:MapPin}]},{id:'account',titulo:'Conta',itens:[{id:'profile',rotulo:'Minha conta',caminho:'/account',icone:UserRound}]}];

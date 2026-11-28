@@ -1,0 +1,41 @@
+.tabela {
+  overflow-x: auto;
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  background: white;
+}
+.tabela__estrutura {
+  width: 100%;
+  font-size: 0.875rem;
+}
+.tabela__titulo {
+  text-align: left;
+  padding: 16px;
+  font-weight: 600;
+}
+.tabela__celula {
+  padding: 16px;
+  border-bottom: 1px solid var(--cor-borda);
+}
+.tabela__estrutura thead {
+  background: #f1f5f9;
+}
+.tabela__celula--esquerda {
+  text-align: left;
+}
+.tabela__celula--centro {
+  text-align: center;
+}
+.tabela__celula--direita {
+  text-align: right;
+}
+.tabela__estrutura--listrada tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+.tabela__estrutura--compacta .tabela__celula {
+  padding: 8px;
+}
+.tabela__vazia {
+  text-align: center;
+  padding: 32px;
+}

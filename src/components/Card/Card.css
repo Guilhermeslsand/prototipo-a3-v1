@@ -1,0 +1,37 @@
+.cartao {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  background: white;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-lg);
+}
+.cartao--elevado {
+  box-shadow: var(--sombra-md);
+}
+.cartao--selecionado {
+  border-color: var(--cor-primaria-escura);
+}
+.cartao--sem-espacamento {
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+.cartao__cabecalho,
+.cartao__rodape {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.cartao__corpo {
+  display: grid;
+  gap: 12px;
+}
+
+/* Adaptação do cartão a telas pequenas. */
+@media (max-width: 480px) {
+  .cartao {
+    padding: 14px;
+  }
+}

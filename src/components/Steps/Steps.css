@@ -1,0 +1,44 @@
+.indicador-etapas {
+  display: flex;
+  list-style: none;
+}
+.indicador-etapas__item {
+  flex: 1;
+  position: relative;
+}
+.indicador-etapas__item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: calc(50% + 24px);
+  width: calc(100% - 48px);
+  height: 2px;
+  background: #cbd5e1;
+}
+.indicador-etapas__controle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  background: none;
+  border: 0;
+  color: inherit;
+  text-align: center;
+}
+.indicador-etapas__numero {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e2e8f0;
+}
+.indicador-etapas__item--atual .indicador-etapas__numero,
+.indicador-etapas__item--concluida .indicador-etapas__numero {
+  background: #0f766e;
+  color: white;
+}
+.indicador-etapas__item--concluida::after {
+  background: #0f766e !important;
+}

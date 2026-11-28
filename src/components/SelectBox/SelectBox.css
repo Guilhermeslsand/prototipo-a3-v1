@@ -1,0 +1,14 @@
+.caixa-selecao {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.caixa-selecao__entrada {
+  accent-color: var(--cor-primaria-escura);
+  width: 18px;
+  height: 18px;
+}
+.caixa-selecao__descricao {
+  display: block;
+  color: var(--cor-texto-secundario);
+}
